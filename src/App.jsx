@@ -11,6 +11,13 @@ export default function App() {
 
   const projects = [
     {
+      title: 'AI Code Generator',
+      description: 'Generate production-ready code with AI. Describe what you want and AI generates clean code with unit tests. Powered by Ollama and Mistral model.',
+      tech: ['React', 'Node.js', 'Ollama', 'Mistral', 'Tailwind'],
+      links: { demo: '#', github: 'https://github.com/Praveen7805/ai-code-generator' },
+      highlights: ['AI-Powered Generation', 'Auto Test Creation', '4-5 Min Generation']
+    },
+    {
       title: 'Breast Cancer Predictor',
       description: 'ML-powered predictive model using Logistic Regression. Analyzes medical data to predict cancer diagnosis with 85%+ accuracy. Built with Python, scikit-learn, and Streamlit.',
       tech: ['Python', 'scikit-learn', 'Streamlit', 'pandas'],
@@ -93,10 +100,10 @@ export default function App() {
             <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">Praveen Marimuthu</span>
           </h1>
           <p className="text-xl md:text-2xl text-slate-400 mb-8">
-            Full-Stack Developer | ML Enthusiast | AI Explorer
+            Full-Stack Developer | AI Enthusiast | ML Explorer
           </p>
           <p className="text-lg text-slate-500 mb-12 max-w-2xl mx-auto">
-            Building intelligent applications with modern tech. Experienced in full-stack development, machine learning, and AI integration. Final-year IT student from Sri Sairam Engineering College.
+            Building intelligent applications with modern tech. Experienced in full-stack development, machine learning, and AI integration. IT Graduate from Sri Sairam Engineering College.
           </p>
           <div className="flex gap-4 justify-center mb-12 flex-wrap">
             <a href="https://github.com/Praveen7805" target="_blank" rel="noopener noreferrer" className="px-8 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 font-medium transition-colors">
@@ -119,7 +126,7 @@ export default function App() {
           <div className="grid md:grid-cols-2 gap-8">
             <div>
               <p className="text-slate-300 text-lg leading-relaxed mb-6">
-                I'm a final-year IT student passionate about building intelligent systems. With hands-on experience in full-stack development and machine learning, I love creating solutions that solve real problems.
+                I'm an IT graduate passionate about building intelligent systems. With hands-on experience in full-stack development, machine learning, and AI integration, I love creating solutions that solve real problems.
               </p>
               <p className="text-slate-300 text-lg leading-relaxed">
                 Currently exploring AI/LLM integration and working on projects that combine frontend excellence with backend robustness. Always learning, always building.
@@ -130,7 +137,7 @@ export default function App() {
               <ul className="space-y-3 text-slate-300">
                 <li>📍 Chennai, India</li>
                 <li>🎓 B.Tech IT (2022-2026) - CGPA: 7.91</li>
-                <li>🎯 Actively Pursuing Product Companies</li>
+                <li>💼 2 Internships Completed</li>
                 <li>🔨 Full-Stack Developer</li>
                 <li>🧠 ML & AI Enthusiast</li>
                 <li>⚡ React, Node.js, Python</li>
